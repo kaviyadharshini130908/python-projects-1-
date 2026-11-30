@@ -105,4 +105,98 @@ python chatbot_implementation.py
 ### Files
 - `student_performance (1).ipynb` – Implementation notebook
 - `clean.csv` – Cleaned dataset
+# Day 5 – FastAPI Student API and Chatbot
 
+## Overview
+This project is developed as part of my 15-day Python internship.
+
+It is a simple FastAPI application that provides student information from a CSV file and responds to user messages using a rule-based chatbot.
+
+## Objectives
+- Create a FastAPI application.
+- Develop GET and POST API endpoints.
+- Read student records from a CSV file.
+- Retrieve student details using an ID.
+- Filter student records using a query parameter.
+- Integrate rule-based chatbot responses.
+
+## Technologies Used
+- Python
+- FastAPI
+- Uvicorn
+- CSV
+- Pydantic
+
+## Project Structure
+```text id="s7azw2"
+python-projects-1-/
+├── main.py
+├── schemas.py
+├── csv_reader.py
+├── chatbot.py
+├── chatbot_implementation.py
+├── clean (1).csv
+└── routers/
+    └── students.py
+```
+
+## Installation
+Install the required packages:
+
+```bash id="z5p0zq"
+pip install fastapi uvicorn
+```
+
+## Run the Application
+Run the following command in the project directory:
+
+```bash id="t7c5g3"
+python -m uvicorn main:app --reload
+```
+
+The application runs at:
+
+http://127.0.0.1:8000
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Returns Hello World |
+| GET | `/health` | Checks API status |
+| GET | `/students` | Returns student records |
+| GET | `/students/{id}` | Returns student details by ID |
+| GET | `/students?dept=CSE` | Filters students by department |
+| POST | `/chat` | Returns a chatbot response |
+
+## API Testing
+FastAPI provides Swagger UI for testing the endpoints.
+
+Open:
+
+http://127.0.0.1:8000/docs
+
+## Dataset
+The project uses `clean (1).csv` to read student performance data.
+
+The dataset contains:
+- Gender
+- Race/Ethnicity
+- Parental level of education
+- Math score
+- Reading score
+- Writing score
+- Total marks
+- Average marks
+- Result
+
+## Learning Outcomes
+- Learned to build APIs using FastAPI.
+- Practiced GET and POST methods.
+- Used path parameters and query parameters.
+- Read CSV files using Python.
+- Created and tested API endpoints.
+- Used Swagger UI for API testing.
+
+## Internship
+**Day 5 – Python Internship Task**
