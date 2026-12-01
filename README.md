@@ -200,3 +200,42 @@ The dataset contains:
 
 ## Internship
 **Day 5 – Python Internship Task**
+# Day 6 – FastAPI Advanced Concepts
+
+## Overview
+Day 6 focuses on advanced FastAPI concepts and API development.
+
+## Topics Covered
+1. Pydantic BaseModel
+2. Field Validation
+3. Response Model and Status Codes
+4. HTTPException
+5. APIRouter
+6. Async and Sync Functions
+7. Dependency Injection using Depends()
+8. In-Memory Session Store
+9. CORSMiddleware
+10. Environment Settings using .env
+### Chat History and Student API
+
+Implemented a FastAPI application with the following features:
+
+- Chat request and response models
+- Chat API with session-based message history
+- GET chat history API
+- DELETE chat history API
+- Student API
+- Student marks validation (0–100)
+- Separate chat and student routers
+- CORS configuration
+- Environment settings using .env
+
+## Technologies Used
+- Python
+- FastAPI
+- Pydantic
+- Uvicorn
+- python-dotenv
+
+## Result
+Successfully implemented and tested a FastAPI application with chat history management, student APIs, data validation, and separate routers.
