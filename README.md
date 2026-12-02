@@ -239,3 +239,61 @@ Implemented a FastAPI application with the following features:
 
 ## Result
 Successfully implemented and tested a FastAPI application with chat history management, student APIs, data validation, and separate routers.
+# Day 7 – SQLite, SQLAlchemy and CRUD API
+
+## Overview
+Day 7 focuses on database operations, SQLite integration, SQLAlchemy ORM, FastAPI CRUD APIs, and API testing.
+
+## Topics Covered
+1. SQL Basics – CREATE, INSERT, SELECT, UPDATE, DELETE
+2. SQLite Database using sqlite3
+3. Parameterized SQL Queries
+4. FastAPI CRUD Operations
+5. SQLAlchemy ORM
+6. Database Session Management using Depends()
+7. API Testing using pytest and TestClient
+8. Logging and Error Handling
+
+## Mini Project – Notes CRUD API
+
+Developed a Notes CRUD API using FastAPI and SQLite.
+
+### Features
+- Create a note
+- Get all notes
+- Get a note by ID
+- Update a note
+- Delete a note
+- Store and retrieve chat messages
+- Handle 404 Not Found errors
+- Handle validation errors
+
+## Testing
+Used pytest and FastAPI TestClient to test the API.
+
+Test Results:
+- 8 test cases passed
+- CRUD operations tested
+- 404 error tested
+- Validation error tested
+- Message storage tested
+
+## Technologies Used
+- Python
+- FastAPI
+- SQLite
+- SQLAlchemy
+- pytest
+- TestClient
+
+## Learning Outcomes
+- Learned SQL database operations.
+- Connected SQLite with FastAPI.
+- Practiced CRUD API development.
+- Used SQLAlchemy ORM.
+- Managed database sessions using Depends().
+- Tested APIs using pytest and TestClient.
+- Implemented error handling and logging.
+
+## Internship
+**Day 7 – Python Internship Task**
