@@ -2,3 +2,12 @@
 .env
 chat_history.json
 __pycache__/
+
+# Database files
+*.db
+
+# Virtual environment
+Day 8/.venv/
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/

@@ -297,3 +297,42 @@ Test Results:
 
 ## Internship
 **Day 7 – Python Internship Task**
+## Day 8 – Introduction to Machine Learning & Exploratory Data Analysis
+
+### Topics Covered
+- Introduction to AI, ML, and Deep Learning
+- Types of Machine Learning: Supervised, Unsupervised, and Reinforcement Learning
+- Machine Learning Workflow
+- Data Visualization using Matplotlib
+- Data Visualization using Seaborn
+- Data Analysis: Distributions, Outliers, and Correlation
+- Numerical and Categorical Features
+- One-Hot Encoding and Feature Scaling
+
+### Implementation
+- `ai_ml_dl.py`
+- `ml_types.py`
+- `ml_workflow.py`
+- `plots.py`
+- `seaborn_demo.py`
+- `data_analysis.py`
+- `feature_types.py`
+- `encoding_scaling.py`
+- `eda.ipynb`
+
+### EDA Project
+Performed Exploratory Data Analysis on the Iris dataset using Python, Pandas, Matplotlib, and Seaborn.
+
+**Visualizations:**
+- Species Count Bar Chart
+- Sepal Length Histogram
+- Petal Length Boxplot
+- Petal Length vs Petal Width Scatter Plot
+- Correlation Heatmap
+
+**Analysis:**
+- Dataset information and missing values
+- Correlation table
+- Prediction features and target variable
+
+**Dataset:** Iris Dataset (150 records, 5 columns)
