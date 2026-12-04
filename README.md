@@ -336,3 +336,55 @@ Performed Exploratory Data Analysis on the Iris dataset using Python, Pandas, Ma
 - Prediction features and target variable
 
 **Dataset:** Iris Dataset (150 records, 5 columns)
+# Day 9 – Machine Learning Regression
+
+## Topics Covered
+1. Features (X) and Target (y)
+2. Train/Test Split
+3. Linear Regression
+4. Model Training using fit() and predict()
+5. Polynomial Regression
+6. Evaluation Metrics – MAE, MSE, RMSE and R-squared
+7. Overfitting and Underfitting
+8. Baseline Model Comparison
+
+## Implementation – Student Final Score Prediction
+
+### Objective
+To train a regression model to predict student final scores using study hours and attendance.
+
+### Features
+- Hours Studied
+- Attendance
+
+### Target
+- Final Score
+
+### Algorithm
+- Linear Regression
+
+### Evaluation Results
+
+| Metric | Regression Model | Baseline |
+|---|---:|---:|
+| MAE | 3.07 | 26.92 |
+| RMSE | 3.47 | 27.39 |
+| R-squared | 0.9793 | - |
+
+### Visualization
+Actual vs Predicted scatter plot.
+
+### Result
+Successfully trained a regression model to predict student final scores, evaluated it using MAE, RMSE and R-squared, compared it with a mean baseline, and visualized actual vs predicted values.
+
+## Files Created
+- features_target.py
+- train_test_split.py
+- linear_regression.py
+- fit_predict.py
+- polynomial_regression.py
+- model_metrics.py
+- overfitting_underfitting.py
+- baseline_comparison.py
+- regression_implementation.py
+
