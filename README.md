@@ -387,4 +387,39 @@ Successfully trained a regression model to predict student final scores, evaluat
 - overfitting_underfitting.py
 - baseline_comparison.py
 - regression_implementation.py
+## Day 10 – Classification
 
+### Topics Covered
+- Classification problems
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- K-Nearest Neighbours (KNN)
+- Confusion Matrix
+- Accuracy, Precision, Recall and F1-score
+- Imbalanced Data
+- Cross-Validation
+- Hyperparameter Tuning using GridSearchCV
+
+### Implementation
+Trained and compared three classification models using the Iris dataset:
+1. Logistic Regression
+2. Decision Tree
+3. Random Forest
+
+### Model Comparison
+
+| Model | Accuracy | Precision | Recall | F1-score |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 0.933 | 0.933 | 0.933 | 0.933 |
+| Decision Tree | 0.933 | 0.933 | 0.933 | 0.933 |
+| Random Forest | 0.900 | 0.902 | 0.900 | 0.900 |
+
+### Best Model
+Logistic Regression
+
+### Confusion Matrix
+```text
+[[10  0  0]
+ [ 0  9  1]
+ [ 0  1  9]]
