@@ -423,3 +423,26 @@ Logistic Regression
 [[10  0  0]
  [ 0  9  1]
  [ 0  1  9]]
+## Day 11 – ML Pipeline and FastAPI Deployment
+
+### Topics Covered
+- K-Means Clustering and Elbow Method
+- StandardScaler
+- Scikit-learn Pipeline
+- Model Saving and Loading using Joblib
+- FastAPI Model Deployment
+- Pydantic Input Validation
+- POST /predict Endpoint
+- Model Versioning
+
+### Implementation
+- Trained Logistic Regression using the Iris dataset.
+- Created a Pipeline using StandardScaler and Logistic Regression.
+- Saved the trained model as `model.joblib`.
+- Created FastAPI POST `/predict` endpoint.
+- Added input validation using Pydantic.
+- Returned prediction, flower name, confidence, and model version in JSON.
+- Tested the API using Swagger UI.
+
+### Result
+Successfully trained and deployed a Machine Learning model using FastAPI with input validation and prediction confidence.
