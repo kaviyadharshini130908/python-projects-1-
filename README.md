@@ -446,3 +446,24 @@ Logistic Regression
 
 ### Result
 Successfully trained and deployed a Machine Learning model using FastAPI with input validation and prediction confidence.
+## Day 12 – Natural Language Processing (NLP)
+
+### Topics Covered
+- Text Cleaning and Tokenization
+- Bag of Words and TF-IDF
+- Naive Bayes and Logistic Regression
+- Sentiment Analysis and Spam Detection
+- Text Classification Evaluation
+- Word Embeddings and Transformers
+
+### Implementation: SMS Spam Classification API
+- Used the SMS Spam Collection dataset.
+- Built a TF-IDF + Multinomial Naive Bayes classifier.
+- Dataset contains 5,572 SMS messages.
+- Accuracy: 96.1%
+- Precision: 1.0
+- Recall: 0.705
+- Saved the trained model using Joblib.
+- Created a FastAPI POST /classify-text endpoint.
+- Added Spam, Normal, and Complaint message tagging.
+- Tested the API using Swagger UI.
