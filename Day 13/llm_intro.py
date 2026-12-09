@@ -1,0 +1,12 @@
+
+print("What is an LLM?")
+print("LLM stands for Large Language Model.")
+print("\nHow does an LLM work?")
+print("1. User enters a question.")
+print("2. The question is sent to the LLM.")
+print("3. The LLM understands the text.")
+print("4. The LLM generates a response.")
+print("\nExamples of LLMs:")
+print("1. ChatGPT")
+print("2. Google Gemini")
+print("3. Claude")

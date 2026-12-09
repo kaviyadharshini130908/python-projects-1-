@@ -467,3 +467,22 @@ Successfully trained and deployed a Machine Learning model using FastAPI with in
 - Created a FastAPI POST /classify-text endpoint.
 - Added Spam, Normal, and Complaint message tagging.
 - Tested the API using Swagger UI.
+## Day 13 – Large Language Models (LLMs)
+
+### Topics Covered
+- Introduction to Large Language Models
+- Gemini API Integration using Python
+- System Prompts and Conversation History
+- Prompt Engineering
+- Streaming Responses
+- API Error Handling
+- Responsible AI
+
+### Implementation
+- Integrated Google Gemini API with FastAPI.
+- Stored API key securely using a .env file.
+- Stored chat messages in SQLite database.
+- Used the last 10 messages as conversation history.
+- Created POST /chat and POST /chat/stream endpoints.
+- Added rule-based fallback.
+- Created an HTML and JavaScript chat interface.
