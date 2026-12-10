@@ -1,0 +1,6 @@
+Python is a popular programming language.
+Python is easy to learn and understand.
+Python is used in Artificial Intelligence.
+Machine Learning is a part of Artificial Intelligence.
+RAG stands for Retrieval-Augmented Generation.
+RAG uses external documents to answer questions.

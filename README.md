@@ -486,3 +486,26 @@ Successfully trained and deployed a Machine Learning model using FastAPI with in
 - Created POST /chat and POST /chat/stream endpoints.
 - Added rule-based fallback.
 - Created an HTML and JavaScript chat interface.
+## Day 14 – Retrieval-Augmented Generation (RAG)
+
+### Topics Covered
+- Understanding LLM knowledge cut-off and hallucination.
+- RAG workflow: Documents → Chunks → Retrieval → Prompt → Answer.
+- Loading TXT, PDF and Markdown documents.
+- Document chunking and keyword retrieval.
+- Semantic search using Gemini embeddings.
+- Cosine similarity and in-memory vector store.
+- Grounded prompts with source references.
+- Prompt injection awareness.
+- Integrating Machine Learning and Gemini LLM using FastAPI.
+
+### Mini Project – Document Q&A Chatbot
+- Created a chatbot using 5 college documents.
+- Split documents into chunks and generated embeddings.
+- Retrieved the top 3 relevant chunks for each question.
+- Generated answers using Gemini LLM.
+- Displayed source filenames with answers.
+- Returned "Not found" when relevant information was unavailable.
+
+### Result
+Successfully implemented RAG concepts and developed a Document Q&A chatbot using Gemini LLM with source-based answers.

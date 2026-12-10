@@ -1,0 +1,12 @@
+
+print("Why do LLMs need RAG?")
+print("\n1. Knowledge Cut-off")
+print("LLMs may not know information created after their training.")
+print("\n2. Hallucination")
+print("LLMs may sometimes generate incorrect information.")
+print("\n3. Own Data")
+print("RAG helps LLMs answer using our own documents.")
+print("\nExample:")
+print("Question: What is my internship duration?")
+print("Without RAG: The LLM may not know.")
+print("With RAG: The LLM can retrieve the answer from our document.")

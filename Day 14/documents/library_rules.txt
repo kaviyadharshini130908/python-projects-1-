@@ -1,0 +1,11 @@
+College Library Rules
+
+The library is open from 9 AM to 5 PM on working days.
+
+Students can borrow up to three books at a time.
+
+Books must be returned within 14 days.
+
+Students must maintain silence inside the library.
+
+A fine will be charged for late book returns.
