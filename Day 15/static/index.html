@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Student Assistant</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2563eb;
+        }
+
+        #chat-box {
+            height: 350px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        .message {
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 10px;
+            max-width: 85%;
+        }
+
+        .user {
+            background: #dbeafe;
+            margin-left: auto;
+        }
+
+        .bot {
+            background: #dcfce7;
+        }
+
+        .error {
+            background: #fee2e2;
+        }
+
+        input {
+            width: 75%;
+            padding: 12px;
+        }
+
+        button {
+            padding: 12px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #loading {
+            color: #64748b;
+            display: none;
+        }
+
+        .sources {
+            font-size: 12px;
+            color: #475569;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Student Assistant</h1>
+
+    <div id="chat-box"></div>
+
+    <p id="loading">Thinking... Please wait</p>
+
+    <input
+        type="text"
+        id="question"
+        placeholder="Ask your college-related question..."
+    >
+
+    <button onclick="sendMessage()">Send</button>
+
+</div>
+
+<script>
+
+async function sendMessage() {
+
+    const input = document.getElementById("question");
+    const chatBox = document.getElementById("chat-box");
+    const loading = document.getElementById("loading");
+
+    const question = input.value.trim();
+
+    if (!question) return;
+
+    chatBox.innerHTML +=
+        `<div class="message user">${escapeHTML(question)}</div>`;
+
+    input.value = "";
+    loading.style.display = "block";
+
+    try {
+
+        const response = await fetch("/chat", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ question: question })
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.detail || "Something went wrong");
+        }
+
+        const sources = data.sources.length
+            ? data.sources.join(", ")
+            : "No matching source found";
+
+        chatBox.innerHTML += `
+            <div class="message bot">
+                ${escapeHTML(data.answer)}
+                <div class="sources">
+                    Sources: ${escapeHTML(sources)}
+                </div>
+            </div>
+        `;
+
+    } catch (error) {
+
+        chatBox.innerHTML += `
+            <div class="message error">
+                Error: ${escapeHTML(error.message)}
+            </div>
+        `;
+
+    } finally {
+
+        loading.style.display = "none";
+        chatBox.scrollTop = chatBox.scrollHeight;
+
+    }
+}
+
+function escapeHTML(text) {
+    return String(text).replace(/[&<>"']/g, function(char) {
+        return {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#039;"
+        }[char];
+    });
+}
+
+</script>
+
+</body>
+</html>

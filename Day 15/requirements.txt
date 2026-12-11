@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+google-genai
+scikit-learn
+joblib
+numpy
+pydantic
+python-dotenv
+sqlalchemy
+httpx
+pytest
